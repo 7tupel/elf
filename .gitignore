@@ -1,0 +1,11 @@
+# local caches are not added to the repo
+.cpcache/
+.clj-kondo/.cache/
+.lsp/.cache/
+
+# local only
+.local/
+worktrees/
+
+# no need to add the nrepl port file to the repo
+*.nrepl-port
